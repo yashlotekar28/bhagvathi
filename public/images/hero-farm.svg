@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF5F1"/>
+      <stop offset="55%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#FEEDCA"/>
+    </linearGradient>
+    <linearGradient id="ghee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCD890"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F8F6E"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#1B4332" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="900" height="680" rx="36" fill="url(#bg)"/>
+  <!-- Sunlit decorative arcs -->
+  <circle cx="720" cy="140" r="170" fill="#F9BD4E" fill-opacity="0.18"/>
+  <circle cx="150" cy="540" r="200" fill="#2D6A4F" fill-opacity="0.07"/>
+  <!-- Tabletop -->
+  <path d="M0 470 Q450 442 900 470 L900 680 L0 680 Z" fill="#F2F0E8"/>
+  <path d="M0 470 Q450 442 900 470" stroke="#E6E2D5" stroke-width="2"/>
+  <!-- Botanical leaves behind -->
+  <g opacity="0.9">
+    <path d="M225 430 C165 340 165 235 235 160 C275 230 280 340 225 430Z" fill="url(#leaf)"/>
+    <path d="M225 420 L232 185" stroke="#EEF5F1" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+    <path d="M675 430 C725 350 740 250 680 185 C635 255 628 345 675 430Z" fill="#2D6A4F" opacity="0.75"/>
+    <path d="M674 420 L679 205" stroke="#EEF5F1" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  <!-- Center A2 Ghee Glass Jar -->
+  <g filter="url(#softShadow)">
+    <rect x="330" y="210" width="240" height="275" rx="44" fill="#FFFFFF" fill-opacity="0.88" stroke="#D4CEBC" stroke-width="3"/>
+    <rect x="348" y="268" width="204" height="198" rx="32" fill="url(#ghee)"/>
+    <!-- Grainy ghee highlights -->
+    <ellipse cx="450" cy="272" rx="98" ry="18" fill="#FEEBC1"/>
+    <path d="M368 308 Q385 292 405 314 T442 308" stroke="#FFF8EB" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+    <rect x="355" y="280" width="20" height="160" rx="10" fill="#FFFFFF" opacity="0.28"/>
+    <!-- Minimal jar band label -->
+    <rect x="372" y="330" width="156" height="72" rx="14" fill="#FAF9F5" fill-opacity="0.96"/>
+    <text x="450" y="362" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="22" fill="#1B4332">A2 GHEE</text>
+    <text x="450" y="384" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="11" letter-spacing="2" fill="#B45309">BILONA • PURE</text>
+    <!-- Lid -->
+    <rect x="366" y="162" width="168" height="44" rx="14" fill="#1B4332"/>
+    <rect x="380" y="170" width="140" height="8" rx="4" fill="#4F8F6E" opacity="0.45"/>
+    <rect x="354" y="200" width="192" height="18" rx="8" fill="#2D6A4F"/>
+  </g>
+  <!-- Left Ceramic Bowl of Farm Eggs -->
+  <g filter="url(#softShadow)">
+    <ellipse cx="220" cy="400" rx="34" ry="44" transform="rotate(-14 220 400)" fill="#C68A5C"/>
+    <ellipse cx="212" cy="388" rx="10" ry="18" transform="rotate(-14 212 388)" fill="#E3B38D" opacity="0.5"/>
+    <ellipse cx="272" cy="406" rx="35" ry="45" transform="rotate(12 272 406)" fill="#B57548"/>
+    <ellipse cx="266" cy="392" rx="10" ry="18" transform="rotate(12 266 392)" fill="#D99E72" opacity="0.45"/>
+    <ellipse cx="246" cy="422" rx="34" ry="43" fill="#D49A6E"/>
+    <path d="M148 430 C148 485 190 515 246 515 C302 515 344 485 344 430 Z" fill="#FFFFFF" stroke="#E6E2D5" stroke-width="3"/>
+    <ellipse cx="246" cy="430" rx="98" ry="16" fill="#FAF9F5" stroke="#E6E2D5" stroke-width="2"/>
+    <rect x="190" y="458" width="112" height="18" rx="9" fill="#EEF5F1"/>
+  </g>
+  <!-- Right Bowl of Golden Haldi -->
+  <g filter="url(#softShadow)">
+    <path d="M582 435 C582 375 636 332 678 332 C720 332 768 375 768 435 Z" fill="#E89B12"/>
+    <path d="M602 426 C618 378 655 348 678 348 C695 348 708 362 718 378" stroke="#FCD890" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+    <path d="M568 438 C568 492 612 522 675 522 C738 522 782 492 782 438 Z" fill="#1B4332"/>
+    <ellipse cx="675" cy="438" rx="107" ry="17" fill="#D97706"/>
+    <ellipse cx="675" cy="438" rx="92" ry="11" fill="#F0A01F"/>
+  </g>
+  <!-- Subtle Turmeric dots / seeds -->
+  <circle cx="535" cy="545" r="7" fill="#D97706" opacity="0.8"/>
+  <circle cx="556" cy="552" r="5" fill="#F0A01F" opacity="0.9"/>
+  <circle cx="515" cy="558" r="4" fill="#B45309" opacity="0.7"/>
+  <!-- Floating badge -->
+  <g filter="url(#softShadow)">
+    <rect x="52" y="54" width="214" height="58" rx="29" fill="#FFFFFF"/>
+    <circle cx="84" cy="83" r="14" fill="#EEF5F1"/>
+    <path d="M78 83 L82.5 87.5 L91 78.5" stroke="#1B4332" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="108" y="80" font-family="Outfit, sans-serif" font-weight="700" font-size="14" fill="#1B4332">100% Farm Fresh</text>
+    <text x="108" y="96" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#6F8077">Ghee • Eggs • Haldi</text>
+  </g>
+</svg>

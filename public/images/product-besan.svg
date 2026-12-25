@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#E6E2D5"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1B4332" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="190" fill="#EEF5F1"/>
+  <g filter="url(#sh)">
+    <!-- Soft golden besan flour mound -->
+    <path d="M150 328 C172 222 238 176 300 176 C362 176 428 222 450 328 Z" fill="#F2D187"/>
+    <path d="M204 294 C228 238 264 202 300 202" stroke="#FFF8EB" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+    <!-- Clean ceramic bowl -->
+    <path d="M126 322 C126 428 206 482 300 482 C394 482 474 428 474 322 Z" fill="#FFFFFF" stroke="#E6E2D5" stroke-width="3"/>
+    <ellipse cx="300" cy="322" rx="174" ry="24" fill="#FCD890"/>
+    <ellipse cx="300" cy="322" rx="152" ry="16" fill="#F2D187"/>
+    <rect x="214" y="388" width="172" height="44" rx="22" fill="#EEF5F1"/>
+    <text x="300" y="416" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" letter-spacing="2" fill="#1B4332">DESI BESAN</text>
+  </g>
+</svg>
